@@ -1,0 +1,9 @@
+INVOICE
+
+Supplier: Northstar Paper Co.
+Invoice number: INV-2048
+Payment due: 2027-01-15
+Currency: USD
+
+Total amount payable: USD 1,240.00
+Total amount payable: USD 1,420.00

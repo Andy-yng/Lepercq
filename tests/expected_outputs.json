@@ -1,0 +1,62 @@
+{
+  "sample1.txt": {
+    "document_type": "capital_call",
+    "counterparty": "Harbour Ridge Capital Partners IV, L.P.",
+    "amount": 1250000,
+    "currency": "USD",
+    "due_date": "2027-01-15",
+    "reference": "HRCP-IV-CC-0007",
+    "needs_human_review": false,
+    "review_reason": null
+  },
+  "sample2.txt": {
+    "document_type": "distribution_notice",
+    "counterparty": "Alder Bay Growth Fund II",
+    "amount": 480500,
+    "currency": "EUR",
+    "due_date": null,
+    "reference": "ABGF2-D-031",
+    "needs_human_review": true,
+    "review_reason": "The payment date 05/12/2026 is ambiguous without an explicit date format."
+  },
+  "sample3.txt": {
+    "document_type": "invoice",
+    "counterparty": "Northquay Legal LLP",
+    "amount": 18400,
+    "currency": "GBP",
+    "due_date": "2027-01-02",
+    "reference": "2291",
+    "needs_human_review": false,
+    "review_reason": null
+  },
+  "sample4.txt": {
+    "document_type": "other",
+    "counterparty": null,
+    "amount": null,
+    "currency": null,
+    "due_date": null,
+    "reference": null,
+    "needs_human_review": true,
+    "review_reason": "This newsletter is not a financial transaction notice and lacks transaction details."
+  },
+  "edge_case1.txt": {
+    "document_type": "invoice",
+    "counterparty": "Northstar Paper Co.",
+    "amount": null,
+    "currency": "USD",
+    "due_date": "2027-01-15",
+    "reference": "INV-2048",
+    "needs_human_review": true,
+    "review_reason": "Conflicting total amounts prevent determining the amount payable."
+  },
+  "edge_case2.txt": {
+    "document_type": "invoice",
+    "counterparty": "Willow Creek Hosting LLC",
+    "amount": 825.5,
+    "currency": "USD",
+    "due_date": null,
+    "reference": "WCH-774",
+    "needs_human_review": true,
+    "review_reason": "The invoice does not provide a payment due date."
+  }
+}

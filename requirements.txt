@@ -1,0 +1,6 @@
+google-genai==3.11.1
+httpx2==2.18.1
+pydantic==2.14.4
+python-dotenv==1.2.4
+pycountry==26.2.16
+pytest==9.2.0
